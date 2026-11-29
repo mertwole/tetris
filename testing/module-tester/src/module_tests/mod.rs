@@ -15,6 +15,8 @@ mod burn;
 mod field;
 mod game_loop;
 mod lose;
+mod next_piece;
+mod piece;
 mod scores;
 
 type InputPin = Pin<Input<Floating>>;
@@ -71,6 +73,16 @@ where
                 game_loop::run(serial, clk, reset_n, module_specific);
                 panic!("Done");
             }
+            BoardId::Piece => {
+                ufmt::uwriteln!(&mut serial, "piece module found").unwrap();
+                piece::run(serial, clk, reset_n, module_specific);
+                panic!("Done");
+            }
+            BoardId::NextPiece => {
+                ufmt::uwriteln!(&mut serial, "next piece module found").unwrap();
+                next_piece::run(serial, clk, reset_n, module_specific);
+                panic!("Done");
+            }
             BoardId::Invalid(value) => {
                 ufmt::uwriteln!(&mut serial, "invalid module with id={}", value).unwrap();
             }
@@ -85,6 +97,8 @@ enum BoardId {
     Field,
     Scores,
     GameLoop,
+    Piece,
+    NextPiece,
     Invalid(u8),
 }
 
@@ -102,6 +116,8 @@ fn read_board_id(board_id_pins: &[InputPin; 4]) -> BoardId {
         3 => BoardId::Field,
         4 => BoardId::Scores,
         5 => BoardId::GameLoop,
+        6 => BoardId::Piece,
+        7 => BoardId::NextPiece,
         invalid => BoardId::Invalid(invalid),
     }
 }
