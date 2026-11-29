@@ -1,5 +1,6 @@
 module next_piece (
     input wire clk,
+    input wire reset_n,
 
     // Generate the next piece.
     input wire gen,
@@ -32,28 +33,39 @@ module next_piece (
     // 'b101 - S
     // 'b110 - T
     // 'b111 - Z
-    output reg[2:0] type
+    output reg[2:0] type,
+
+    output wire[15:0] debug_lfsr_buffer,
+    output wire[2:0] debug_spawn_count
 );
 
 // Arbitrary initial value.
 reg [15:0] lfsr_buffer = 'h8988;
+assign debug_lfsr_buffer = lfsr_buffer;
 
 // Spawn count modulo 6.
 reg [2:0] spawn_count = 0;
+assign debug_spawn_count = spawn_count;
 
 wire[2:0] first_roll = lfsr_buffer[10:8];
 wire[2:0] second_roll = lfsr_buffer[13:11];
 
 always @(posedge clk) begin
-    lfsr_buffer <= {lfsr_buffer[9] ^ lfsr_buffer[1], lfsr_buffer[15:1]};
+    if (!reset_n) begin
+        spawn_count <= 0;
+        lfsr_buffer <= 'h8988;
+        type <= 0;
+    end else begin
+        lfsr_buffer <= {lfsr_buffer[9] ^ lfsr_buffer[1], lfsr_buffer[15:1]};
 
-    if (gen) begin
-        spawn_count <= spawn_count == 5 ? 0 : spawn_count + 1;
+        if (gen) begin
+            spawn_count <= spawn_count == 5 ? 0 : spawn_count + 1;
 
-        if (first_roll == 0 || first_roll == type) begin
-            type <= second_roll == 0 ? spawn_count + 1 : second_roll;
-        end else begin 
-            type <= first_roll;
+            if (first_roll == 0 || first_roll == type) begin
+                type <= second_roll == 0 ? spawn_count + 1 : second_roll;
+            end else begin 
+                type <= first_roll;
+            end
         end
     end
 end

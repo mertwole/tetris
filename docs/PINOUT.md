@@ -28,6 +28,7 @@ Remark: `burn` and `lose` module pinouts are designed such that it's possible to
 | scores       | 0100          | 4             |
 | game_loop    | 0101          | 5             |
 | piece        | 0110          | 6             |
+| next_piece   | 0111          | 7             |
 
 ## Burn module
 
@@ -169,3 +170,19 @@ Remark: `burn` and `lose` module pinouts are designed such that it's possible to
 | center_x[4]               | [43:40] |
 | rotation[2]               | [45:44] |
 | op_state[2]               | [47:46] |
+
+## Next piece module
+
+| wire                      | io#     |
+| ------------------------- | ------- |
+| **generate**              |         |
+| gen                       | 0       |
+| **read cells**            |         |
+| read_index[2]             | [2:1]   |
+| cell_x[2]                 | [4:3]   |
+| cell_y                    | 5       |
+| **type**                  |         |
+| type[3]                   | [8:6]   |
+| **debug**                 |         |
+| lfsr_buffer[16]           | [44:29] |
+| spawn_count[3]            | [47:45] |

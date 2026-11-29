@@ -336,6 +336,7 @@ module main (
 
   piece piece_inst(
     .clk(clk1x),
+    .reset_n(1),
 
     .spawned_type(spawned_type),
     
