@@ -63,9 +63,9 @@
 		)
 		(symbol "GS4021CPG-G_0_0"
 			(pin input line
-				(at -60.96 17.78 90)
+				(at -27.94 17.78 90)
 				(length 2.54)
-				(name "A1"
+				(name "P1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -73,204 +73,6 @@
 					)
 				)
 				(number "1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -58.42 17.78 90)
-				(length 2.54)
-				(name "B1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -55.88 17.78 90)
-				(length 2.54)
-				(name "C1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -53.34 17.78 90)
-				(length 2.54)
-				(name "D1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "4"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -50.8 17.78 90)
-				(length 2.54)
-				(name "E1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "5"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -48.26 17.78 90)
-				(length 2.54)
-				(name "F1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -45.72 17.78 90)
-				(length 2.54)
-				(name "G1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -43.18 17.78 90)
-				(length 2.54)
-				(name "H1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "8"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -40.64 17.78 90)
-				(length 2.54)
-				(name "J1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "9"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -38.1 17.78 90)
-				(length 2.54)
-				(name "K1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -35.56 17.78 90)
-				(length 2.54)
-				(name "L1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "11"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at -33.02 17.78 90)
-				(length 2.54)
-				(name "M1"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "12"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -288,7 +90,7 @@
 						)
 					)
 				)
-				(number "13"
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -297,16 +99,34 @@
 				)
 			)
 			(pin input line
-				(at -27.94 17.78 90)
+				(at -33.02 17.78 90)
 				(length 2.54)
-				(name "P1"
+				(name "M1"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "14"
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -35.56 17.78 90)
+				(length 2.54)
+				(name "L1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -324,7 +144,7 @@
 						)
 					)
 				)
-				(number "15"
+				(number "5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -333,16 +153,16 @@
 				)
 			)
 			(pin input line
-				(at -20.32 17.78 90)
+				(at 12.7 17.78 90)
 				(length 2.54)
-				(name "A2"
+				(name "P2"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "16"
+				(number "6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -351,16 +171,70 @@
 				)
 			)
 			(pin input line
-				(at -17.78 17.78 90)
+				(at 10.16 17.78 90)
 				(length 2.54)
-				(name "B2"
+				(name "N2"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "17"
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 7.62 17.78 90)
+				(length 2.54)
+				(name "M2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 5.08 17.78 90)
+				(length 2.54)
+				(name "L2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 15.24 17.78 90)
+				(length 2.54)
+				(name "DP2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -378,7 +252,7 @@
 						)
 					)
 				)
-				(number "18"
+				(number "11"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -396,7 +270,7 @@
 						)
 					)
 				)
-				(number "19"
+				(number "12"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -414,7 +288,7 @@
 						)
 					)
 				)
-				(number "20"
+				(number "13"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -423,16 +297,106 @@
 				)
 			)
 			(pin input line
-				(at -7.62 17.78 90)
+				(at -55.88 17.78 90)
 				(length 2.54)
-				(name "F2"
+				(name "C1"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "21"
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -53.34 17.78 90)
+				(length 2.54)
+				(name "D1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -50.8 17.78 90)
+				(length 2.54)
+				(name "E1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -45.72 17.78 90)
+				(length 2.54)
+				(name "G1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -60.96 17.78 90)
+				(length 2.54)
+				(name "A1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -58.42 17.78 90)
+				(length 2.54)
+				(name "B1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -450,6 +414,42 @@
 						)
 					)
 				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -20.32 17.78 90)
+				(length 2.54)
+				(name "A2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -17.78 17.78 90)
+				(length 2.54)
+				(name "B2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
 				(number "22"
 					(effects
 						(font
@@ -459,9 +459,9 @@
 				)
 			)
 			(pin input line
-				(at -2.54 17.78 90)
+				(at 2.54 17.78 90)
 				(length 2.54)
-				(name "H2"
+				(name "K2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -495,9 +495,9 @@
 				)
 			)
 			(pin input line
-				(at 2.54 17.78 90)
+				(at -20.32 60.96 270)
 				(length 2.54)
-				(name "K2"
+				(name "Dig2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -513,9 +513,9 @@
 				)
 			)
 			(pin input line
-				(at 5.08 17.78 90)
+				(at -2.54 17.78 90)
 				(length 2.54)
-				(name "L2"
+				(name "H2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -531,9 +531,9 @@
 				)
 			)
 			(pin input line
-				(at 7.62 17.78 90)
+				(at -7.62 17.78 90)
 				(length 2.54)
-				(name "M2"
+				(name "F2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -549,9 +549,9 @@
 				)
 			)
 			(pin input line
-				(at 10.16 17.78 90)
+				(at -38.1 17.78 90)
 				(length 2.54)
-				(name "N2"
+				(name "K1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -567,9 +567,9 @@
 				)
 			)
 			(pin input line
-				(at 12.7 17.78 90)
+				(at -40.64 17.78 90)
 				(length 2.54)
-				(name "P2"
+				(name "J1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -577,24 +577,6 @@
 					)
 				)
 				(number "29"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin input line
-				(at 15.24 17.78 90)
-				(length 2.54)
-				(name "DP2"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "30"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -612,6 +594,24 @@
 						)
 					)
 				)
+				(number "30"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -43.18 17.78 90)
+				(length 2.54)
+				(name "H1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
 				(number "31"
 					(effects
 						(font
@@ -621,9 +621,9 @@
 				)
 			)
 			(pin input line
-				(at -20.32 60.96 270)
+				(at -48.26 17.78 90)
 				(length 2.54)
-				(name "Dig2"
+				(name "F1"
 					(effects
 						(font
 							(size 1.27 1.27)

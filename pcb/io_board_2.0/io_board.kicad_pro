@@ -661,7 +661,7 @@
         "uuid": "aad1238c-1cbb-43cd-b841-4803d2e9da0c"
       }
     ],
-    "used_designators": "R1-46,J1,#PWR1-527,D1-208,C1-242,LED1-12,Q1-23,U1-7",
+    "used_designators": "R1-46,J1,#PWR1-527,D1-208,C1-242,LED1-12,Q1-23,U1-7,RN1-12",
     "variants": []
   },
   "sheets": [
@@ -670,43 +670,43 @@
       "Root"
     ],
     [
-      "aa7b9a6c-9ae3-4a76-8e78-7654fb67f74a",
+      "984a9bc8-a68c-47e8-85e3-0e9cefed161e",
       "double-led-row"
     ],
     [
-      "fa216dab-8673-42ea-8905-28353b0f003d",
+      "413a23fd-189b-45ac-8178-cc0f73c2990b",
       "double-led-row1"
     ],
     [
-      "449fa6b0-935b-4655-9d57-dd334c0c173b",
+      "9ae5595d-bc5a-43e0-ab0d-c636fe94b758",
       "double-led-row2"
     ],
     [
-      "f7a154aa-609a-4c58-bfa6-2e3898652420",
+      "dfd2dd5f-4288-4aaf-a582-4c88b0849683",
       "double-led-row3"
     ],
     [
-      "e3973b37-0220-4ffe-80c9-20b85111e24d",
+      "d9bbb010-c21b-4834-9c3e-352f668048d6",
       "double-led-row4"
     ],
     [
-      "1be1ecf8-a7fb-44eb-b650-649395a849d2",
+      "68d99543-b912-4742-8398-985ec0ff5f20",
       "double-led-row5"
     ],
     [
-      "27f4b74d-d19a-4c4b-977f-4862706bbf3e",
+      "8fa8ac06-7677-4b55-92f8-e8e7fba94e1c",
       "double-led-row6"
     ],
     [
-      "19c65fb2-4163-4569-b030-996cee22dff2",
+      "6cadc124-de82-4f68-b06e-5527cbcde3af",
       "double-led-row7"
     ],
     [
-      "236cf919-d325-490b-8859-60153b730d97",
+      "42783288-7f12-4e5f-a4ee-cef19106d47e",
       "double-led-row8"
     ],
     [
-      "915f197d-8f6e-48d8-b1ae-bc3291427d10",
+      "de391694-efca-4efa-b6d8-dffe4004d6a4",
       "double-led-row9"
     ]
   ],
