@@ -7937,6 +7937,16 @@
 		)
 		(uuid "0ae494dc-9f7a-4b6c-9aa2-564228e1b222")
 	)
+	(wire
+		(pts
+			(xy 224.79 95.25) (xy 224.79 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b286c37-1152-4566-8612-4b205bf4153e")
+	)
 	(bus
 		(pts
 			(xy 387.35 116.84) (xy 387.35 124.46)
@@ -8316,6 +8326,16 @@
 			(type default)
 		)
 		(uuid "13c9036e-fe8c-476c-a84a-1c83cb7eb75a")
+	)
+	(wire
+		(pts
+			(xy 227.33 95.25) (xy 224.79 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "13f255ce-256c-4460-b300-9408d788eaca")
 	)
 	(wire
 		(pts
@@ -9159,16 +9179,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 93.98) (xy 224.79 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2eb6137a-eaa6-461f-89aa-9c2802c819d0")
-	)
-	(wire
-		(pts
 			(xy 281.94 377.19) (xy 281.94 379.73)
 		)
 		(stroke
@@ -9627,16 +9637,6 @@
 		)
 		(uuid "3bad5093-5de8-4271-8f4d-27ffbd770aa0")
 	)
-	(wire
-		(pts
-			(xy 223.52 93.98) (xy 224.79 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3bc56d53-71dd-40f1-b2d6-c51724ce37b2")
-	)
 	(bus
 		(pts
 			(xy 294.64 140.97) (xy 294.64 143.51)
@@ -9776,6 +9776,16 @@
 			(type default)
 		)
 		(uuid "3e65dced-23d4-4aae-af75-8ed02d29eb6d")
+	)
+	(wire
+		(pts
+			(xy 224.79 93.98) (xy 223.52 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e89abc6-ec1c-411d-b062-d4b637d2c06c")
 	)
 	(wire
 		(pts
@@ -14926,16 +14936,6 @@
 			(type default)
 		)
 		(uuid "d7bd711d-fe36-4888-bcc5-718aaaf75cfc")
-	)
-	(wire
-		(pts
-			(xy 224.79 95.25) (xy 227.33 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d7c35e8b-8ac9-48bf-b677-8feb2525aed6")
 	)
 	(wire
 		(pts
@@ -20476,6 +20476,104 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Pack04")
+		(at 218.44 88.9 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0d1f7a28-2328-4bab-9905-570ab7b46cff")
+		(property "Reference" "RN3"
+			(at 218.44 82.042 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100R X4"
+			(at 218.44 83.82 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C48442_RES-ARRAY-SMD_0402-8P-L2_0-W1_0-BL"
+			(at 218.44 81.915 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4 resistor network, parallel topology"
+			(at 218.44 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "1df4ad17-7274-450d-9905-67624e07d968")
+		)
+		(pin "2"
+			(uuid "da8ba2ab-f4ec-4a18-ad72-2ce8c501f933")
+		)
+		(pin "5"
+			(uuid "4cdfc688-578a-4b66-98c5-119306c9d171")
+		)
+		(pin "8"
+			(uuid "577df2c0-577f-432a-bb18-465fd090599c")
+		)
+		(pin "1"
+			(uuid "5decbbcd-5997-48d0-b521-f97e7f3c6c80")
+		)
+		(pin "3"
+			(uuid "9df62a4e-abd1-4b20-a28f-d0b6c311248e")
+		)
+		(pin "4"
+			(uuid "5b570045-f47b-4661-aae0-c7776a24b01e")
+		)
+		(pin "6"
+			(uuid "95ab09b4-35cf-46ec-82cd-2013bcce123b")
+		)
+		(instances
+			(project "io_board"
+				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
+					(reference "RN3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Transistor_FET:2N7002")
 		(at 80.01 287.02 0)
 		(unit 1)
@@ -21028,6 +21126,104 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Pack04")
+		(at 218.44 53.34 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1c977f73-a454-47d4-989b-44e5911c7d00")
+		(property "Reference" "RN1"
+			(at 218.44 46.228 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100R X4"
+			(at 218.44 48.26 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C48442_RES-ARRAY-SMD_0402-8P-L2_0-W1_0-BL"
+			(at 218.44 46.355 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4 resistor network, parallel topology"
+			(at 218.44 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "cc1aebee-888f-49c4-aa70-7fbad6e39fcd")
+		)
+		(pin "2"
+			(uuid "875fa1d3-fd17-4385-81e9-d98c2809c33e")
+		)
+		(pin "5"
+			(uuid "84f2d1a9-9a65-4794-a004-48cf623bd380")
+		)
+		(pin "8"
+			(uuid "593abb7e-1bd2-450e-b20e-63da74cf8024")
+		)
+		(pin "1"
+			(uuid "bdbee448-23b4-4286-87b1-3006b711f7a6")
+		)
+		(pin "3"
+			(uuid "ed30b4b5-3c92-4bc5-be5b-23f2f6fda2c1")
+		)
+		(pin "4"
+			(uuid "eb791847-a183-4b2b-b07b-0b5adfb0bcbb")
+		)
+		(pin "6"
+			(uuid "5402fc51-28fb-4a86-b80f-6b4fc7a68b63")
+		)
+		(instances
+			(project "io_board"
+				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
+					(reference "RN1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 201.93 381 0)
 		(unit 1)
@@ -21447,6 +21643,7 @@
 	(symbol
 		(lib_id "PCIe:PCIe_Side_Connector")
 		(at 241.3 88.9 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21454,10 +21651,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2f801e79-c7e3-478d-8580-248ad86c74f7")
 		(property "Reference" "U1"
-			(at 250.19 48.006 0)
+			(at 232.41 48.006 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22135,104 +22331,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Pack04")
-		(at 264.16 142.24 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3a194960-b28e-4a19-9e95-ec0b5eb5c26a")
-		(property "Reference" "RN6"
-			(at 264.16 151.892 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R X4"
-			(at 264.16 150.114 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lcsc_footprints:C48442_RES-ARRAY-SMD_0402-8P-L2_0-W1_0-BL"
-			(at 264.16 135.255 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 264.16 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4 resistor network, parallel topology"
-			(at 264.16 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "370a4c52-bc69-4b7e-9ed2-a2246d8defbe")
-		)
-		(pin "2"
-			(uuid "11f06cc2-abfb-4641-936f-d24acb16f2a1")
-		)
-		(pin "5"
-			(uuid "e4e3b5bf-9bc2-4df4-b218-294f1083a825")
-		)
-		(pin "8"
-			(uuid "f7f45f4c-9a8a-4119-852a-680371761c64")
-		)
-		(pin "1"
-			(uuid "fefcf3ed-2451-4388-a676-17559ed3ff5c")
-		)
-		(pin "3"
-			(uuid "da2d6657-1528-494c-995d-1a1887a07334")
-		)
-		(pin "4"
-			(uuid "96caa138-e5be-43a2-add3-1fc9583c563c")
-		)
-		(pin "6"
-			(uuid "d936d950-ae4b-425d-9dc7-af23eb5428b0")
-		)
-		(instances
-			(project "io_board"
-				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
-					(reference "RN6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "LED:Inolux_IN-PI554FCH")
 		(at 210.82 350.52 0)
 		(unit 1)
@@ -22315,6 +22413,200 @@
 			(project "io_board"
 				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
 					(reference "D205")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Pack04")
+		(at 264.16 144.78 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "401efc8e-ac05-4f6f-843d-91bcb1395979")
+		(property "Reference" "RN6"
+			(at 264.414 151.638 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100R X4"
+			(at 264.668 149.86 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C48442_RES-ARRAY-SMD_0402-8P-L2_0-W1_0-BL"
+			(at 264.16 151.765 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4 resistor network, parallel topology"
+			(at 264.16 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "217f1edb-8076-4211-8cbc-3a742b99ee7e")
+		)
+		(pin "2"
+			(uuid "175d6bf6-f738-4853-9980-07f2cb8d6e28")
+		)
+		(pin "5"
+			(uuid "dbb6a3e2-598f-4727-9162-0119928eea92")
+		)
+		(pin "8"
+			(uuid "3d27828f-eef5-436f-8909-ead74acb7d43")
+		)
+		(pin "1"
+			(uuid "e4399edf-62a5-4865-ad4d-372b24285816")
+		)
+		(pin "3"
+			(uuid "6256561b-1d2d-4cab-91f7-a567c72324a7")
+		)
+		(pin "4"
+			(uuid "157ce8aa-51ed-4cef-95f2-c706ba61ad4c")
+		)
+		(pin "6"
+			(uuid "6a92bd88-f9b8-4238-bb37-d5abc5e3e8c4")
+		)
+		(instances
+			(project "io_board"
+				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
+					(reference "RN6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Pack04")
+		(at 264.16 104.14 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "42b1247f-3858-4653-b8a6-80c7c7f62178")
+		(property "Reference" "RN12"
+			(at 264.16 111.76 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100R X4"
+			(at 264.16 109.474 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C48442_RES-ARRAY-SMD_0402-8P-L2_0-W1_0-BL"
+			(at 264.16 111.125 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4 resistor network, parallel topology"
+			(at 264.16 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "88656b5f-76d5-4e5f-8b54-2b7ae573ef51")
+		)
+		(pin "2"
+			(uuid "208c3a80-08a5-4137-88d0-2062a475c810")
+		)
+		(pin "5"
+			(uuid "7a1b3c36-05b3-49a0-b383-b165969b97fb")
+		)
+		(pin "8"
+			(uuid "fda0bfa2-8591-41d4-b319-4fa4be1816ed")
+		)
+		(pin "1"
+			(uuid "bea32498-b8ba-4a0a-b197-688435aac030")
+		)
+		(pin "3"
+			(uuid "e0f2f59e-42b9-4766-ab46-e1f78d6268f2")
+		)
+		(pin "4"
+			(uuid "4f1a658e-9c85-44d9-84a9-43d7f3c76312")
+		)
+		(pin "6"
+			(uuid "666bcc3f-d624-45ce-99eb-6f4063cc17c3")
+		)
+		(instances
+			(project "io_board"
+				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
+					(reference "RN12")
 					(unit 1)
 				)
 			)
@@ -22732,6 +23024,103 @@
 			(project "io_board"
 				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
 					(reference "Q22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Pack04")
+		(at 264.16 68.58 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4e07c2e7-edad-4ddf-8581-dbef4380c3bd")
+		(property "Reference" "RN10"
+			(at 264.16 76.2 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100R X4"
+			(at 264.16 73.914 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C48442_RES-ARRAY-SMD_0402-8P-L2_0-W1_0-BL"
+			(at 264.16 75.565 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4 resistor network, parallel topology"
+			(at 264.16 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "eab860f5-1989-4326-9a08-fc45f72169ac")
+		)
+		(pin "2"
+			(uuid "4f1d626b-aa7f-4eb1-8da7-b87218254b0d")
+		)
+		(pin "5"
+			(uuid "6b761427-0f11-4c4e-aa9c-54eae96efb14")
+		)
+		(pin "8"
+			(uuid "4ef6a270-64e3-4dfe-96ea-02572c229849")
+		)
+		(pin "1"
+			(uuid "6d460a50-0452-48d0-aa1f-d99031ed28cd")
+		)
+		(pin "3"
+			(uuid "5c02b8a1-f82d-40f0-8bf2-bdab03577c73")
+		)
+		(pin "4"
+			(uuid "04af7e69-c32b-4671-99df-9b995b17b58f")
+		)
+		(pin "6"
+			(uuid "d42533b3-bcb4-435e-a0a1-6938708db126")
+		)
+		(instances
+			(project "io_board"
+				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
+					(reference "RN10")
 					(unit 1)
 				)
 			)
@@ -23181,6 +23570,103 @@
 	)
 	(symbol
 		(lib_id "Device:R_Pack04")
+		(at 264.16 91.44 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5cce3b2b-1c7f-47d9-b566-c1759739fdf1")
+		(property "Reference" "RN11"
+			(at 264.16 81.28 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100R X4"
+			(at 264.16 83.566 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C48442_RES-ARRAY-SMD_0402-8P-L2_0-W1_0-BL"
+			(at 264.16 98.425 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4 resistor network, parallel topology"
+			(at 264.16 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "a5d890eb-da6b-4fe0-8f50-eb4c49d4f990")
+		)
+		(pin "2"
+			(uuid "e143c9a9-f734-40c0-8f89-3365b17e7aa5")
+		)
+		(pin "5"
+			(uuid "fb3fe71f-6d5d-45e2-9fda-700238167cdb")
+		)
+		(pin "8"
+			(uuid "8d5e2cd0-efb8-4e38-9fea-11ae42baecda")
+		)
+		(pin "1"
+			(uuid "d6b16c25-354b-471a-9d10-771f04f84b81")
+		)
+		(pin "3"
+			(uuid "afa4bec2-8a93-44ed-ba81-475cdced2f08")
+		)
+		(pin "4"
+			(uuid "962aad22-f9e4-45ae-99ee-734a98a279ac")
+		)
+		(pin "6"
+			(uuid "81173ddf-bd1b-4b24-a495-707fc187fc1a")
+		)
+		(instances
+			(project "io_board"
+				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
+					(reference "RN11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Pack04")
 		(at 218.44 129.54 90)
 		(unit 1)
 		(body_style 1)
@@ -23271,104 +23757,6 @@
 			(project "io_board"
 				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
 					(reference "RN7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Pack04")
-		(at 264.16 129.54 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5f63e5c9-d898-4c4f-8501-de2dcee95598")
-		(property "Reference" "RN5"
-			(at 263.906 122.174 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R X4"
-			(at 263.906 124.206 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lcsc_footprints:C48442_RES-ARRAY-SMD_0402-8P-L2_0-W1_0-BL"
-			(at 264.16 122.555 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 264.16 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4 resistor network, parallel topology"
-			(at 264.16 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "d3dec4ae-2be3-4cd2-9d56-ddf01dc83c12")
-		)
-		(pin "2"
-			(uuid "a5805d0c-5a85-493c-b2fc-78e7bb40638c")
-		)
-		(pin "5"
-			(uuid "e282df57-ba92-4b33-aff2-3c676a528c1a")
-		)
-		(pin "8"
-			(uuid "d60c7760-552d-4d0b-b9c7-54a9b123734f")
-		)
-		(pin "1"
-			(uuid "38a2f692-dc26-4b33-a446-786dabec21a8")
-		)
-		(pin "3"
-			(uuid "57706775-e45b-4a7a-aeac-5f21db8f8ad8")
-		)
-		(pin "4"
-			(uuid "970c08c9-75eb-4367-b0a4-5d3ac9cabbef")
-		)
-		(pin "6"
-			(uuid "7f73ccda-15f8-4aba-8b20-f77bead60e70")
-		)
-		(instances
-			(project "io_board"
-				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
-					(reference "RN5")
 					(unit 1)
 				)
 			)
@@ -23955,103 +24343,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Pack04")
-		(at 218.44 88.9 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "69a09b13-38ed-42ab-82d0-8d14aa6ed52a")
-		(property "Reference" "RN3"
-			(at 218.694 81.534 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R X4"
-			(at 218.694 83.566 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lcsc_footprints:C48442_RES-ARRAY-SMD_0402-8P-L2_0-W1_0-BL"
-			(at 218.44 81.915 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4 resistor network, parallel topology"
-			(at 218.44 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "a4a81351-d0c0-40fb-b468-8d9a215e70a2")
-		)
-		(pin "2"
-			(uuid "6faaee97-ef35-4a83-92f9-bc3fbc79a9c4")
-		)
-		(pin "5"
-			(uuid "abe92b8f-fcc6-4c3b-b6db-d5f904ce80a6")
-		)
-		(pin "8"
-			(uuid "7a5da75d-80f6-4296-910c-01d9df995128")
-		)
-		(pin "1"
-			(uuid "0d7ead54-ab15-4b05-90d8-0644b66dfea6")
-		)
-		(pin "3"
-			(uuid "ee2d29c6-6534-43fb-b792-a38cf982511e")
-		)
-		(pin "4"
-			(uuid "062321b0-a75b-47fd-8c12-c31583c38c44")
-		)
-		(pin "6"
-			(uuid "c95844a6-da21-472a-aa0a-5c8c67f87c81")
-		)
-		(instances
-			(project "io_board"
-				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
-					(reference "RN3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 246.38 359.41 0)
 		(unit 1)
@@ -24632,103 +24923,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Pack04")
-		(at 218.44 53.34 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7809fc2a-9d5d-4658-9c4e-3c73ebb2f239")
-		(property "Reference" "RN1"
-			(at 218.694 45.974 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R X4"
-			(at 218.694 48.006 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lcsc_footprints:C48442_RES-ARRAY-SMD_0402-8P-L2_0-W1_0-BL"
-			(at 218.44 46.355 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4 resistor network, parallel topology"
-			(at 218.44 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "1d742b87-9a1d-4a30-8cda-32aca738b4b4")
-		)
-		(pin "2"
-			(uuid "cf829268-e4ad-4f1a-a4c4-c13c723b5059")
-		)
-		(pin "5"
-			(uuid "706e2edc-e8d4-4371-a7eb-b31f926d93b8")
-		)
-		(pin "8"
-			(uuid "ce4e3804-2de1-4f23-9731-c08114652d2d")
-		)
-		(pin "1"
-			(uuid "448b07fc-de77-42ab-aafb-8d523f6b669c")
-		)
-		(pin "3"
-			(uuid "9b022dd8-ff94-43a3-a763-4e68fdcd76c0")
-		)
-		(pin "4"
-			(uuid "b20c5418-58e4-4bdf-b409-e5aca8bb1024")
-		)
-		(pin "6"
-			(uuid "477df243-c9d8-4c57-8863-d6c024a69bc0")
-		)
-		(instances
-			(project "io_board"
-				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
-					(reference "RN1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 342.9 218.44 0)
 		(unit 1)
@@ -25097,103 +25291,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Pack04")
-		(at 218.44 66.04 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7d5a539c-9699-4f06-a57f-5540fc347d6d")
-		(property "Reference" "RN2"
-			(at 218.44 75.692 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R X4"
-			(at 218.44 73.914 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lcsc_footprints:C48442_RES-ARRAY-SMD_0402-8P-L2_0-W1_0-BL"
-			(at 218.44 59.055 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4 resistor network, parallel topology"
-			(at 218.44 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "0f65a22f-1d3f-46f3-8e56-14e479b0e632")
-		)
-		(pin "2"
-			(uuid "a50caa82-9f63-4cd4-b833-aa4d461cb851")
-		)
-		(pin "5"
-			(uuid "f7d790a1-50b5-4f6d-85b3-681b4b154b49")
-		)
-		(pin "8"
-			(uuid "f3d5dba8-fef4-4b0c-8bb7-7e295defad87")
-		)
-		(pin "1"
-			(uuid "f9c2e0ff-b622-4f36-91b6-adaff467003b")
-		)
-		(pin "3"
-			(uuid "a53fb267-28d6-40d5-8e28-2d1afcd52aae")
-		)
-		(pin "4"
-			(uuid "047884e4-6c96-4a2d-a2f7-9c34ea82ea95")
-		)
-		(pin "6"
-			(uuid "bca6f012-2c35-45ee-a796-0f53c6b5fbaa")
-		)
-		(instances
-			(project "io_board"
-				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
-					(reference "RN2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 259.08 374.65 0)
 		(unit 1)
@@ -25504,104 +25601,6 @@
 			(project "io_board"
 				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
 					(reference "#PWR0406")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Pack04")
-		(at 264.16 66.04 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "8cf2b682-16df-4465-bfe4-1dee8753156e")
-		(property "Reference" "RN10"
-			(at 264.16 75.692 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R X4"
-			(at 264.16 73.914 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lcsc_footprints:C48442_RES-ARRAY-SMD_0402-8P-L2_0-W1_0-BL"
-			(at 264.16 59.055 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 264.16 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4 resistor network, parallel topology"
-			(at 264.16 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "7ac85f58-6ecd-4a01-8465-bde5f08eb473")
-		)
-		(pin "2"
-			(uuid "2bf0959a-35d8-41ec-a18c-edd573e60c80")
-		)
-		(pin "5"
-			(uuid "7104547e-260f-4ad1-a01e-51fa3d42407c")
-		)
-		(pin "8"
-			(uuid "7d7fdb80-e2b0-4bdb-a8d7-bac61e35eb2d")
-		)
-		(pin "1"
-			(uuid "33525e2c-c3f9-4569-aa77-06c861d65ba1")
-		)
-		(pin "3"
-			(uuid "7aa38c87-15b7-4e07-85fe-9609026520fb")
-		)
-		(pin "4"
-			(uuid "e5600552-2057-49b2-ba2b-559356ac51c3")
-		)
-		(pin "6"
-			(uuid "cdaecd56-66b3-41e0-844e-774c277fad91")
-		)
-		(instances
-			(project "io_board"
-				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
-					(reference "RN10")
 					(unit 1)
 				)
 			)
@@ -26498,6 +26497,103 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Pack04")
+		(at 264.16 132.08 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "99899ff1-a60d-4b00-99e4-58a9b3f1869a")
+		(property "Reference" "RN5"
+			(at 264.414 121.92 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100R X4"
+			(at 264.414 124.206 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C48442_RES-ARRAY-SMD_0402-8P-L2_0-W1_0-BL"
+			(at 264.16 139.065 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 264.16 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4 resistor network, parallel topology"
+			(at 264.16 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "77313ef7-55a7-4ce1-8e7b-9157cffce38b")
+		)
+		(pin "2"
+			(uuid "f5e86c5d-7975-4d28-97fe-a74bb9689674")
+		)
+		(pin "5"
+			(uuid "dc3d47e0-4a56-4ef8-bf3a-5d11e6465833")
+		)
+		(pin "8"
+			(uuid "46baf294-a1a9-4728-ae2f-6ae7b2ffc309")
+		)
+		(pin "1"
+			(uuid "16f5a635-f1f6-431f-a448-715e146212ba")
+		)
+		(pin "3"
+			(uuid "d8c7d516-7461-4ca6-a502-bc69d454741f")
+		)
+		(pin "4"
+			(uuid "fc1867bd-4ff5-4d9b-9fcf-b5b033e44669")
+		)
+		(pin "6"
+			(uuid "b9659fae-7fa7-4138-8804-b96a7e681393")
+		)
+		(instances
+			(project "io_board"
+				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
+					(reference "RN5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 82.55 170.18 0)
 		(unit 1)
@@ -26657,202 +26753,6 @@
 			(project "io_board"
 				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
 					(reference "Q21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Pack04")
-		(at 264.16 101.6 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a3e30d2f-0f18-4d7f-8ede-be1069fb2ec9")
-		(property "Reference" "RN12"
-			(at 264.16 111.252 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R X4"
-			(at 264.16 109.474 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lcsc_footprints:C48442_RES-ARRAY-SMD_0402-8P-L2_0-W1_0-BL"
-			(at 264.16 94.615 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 264.16 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4 resistor network, parallel topology"
-			(at 264.16 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "df3a5161-939c-41b5-97d8-b629dd0d9b12")
-		)
-		(pin "2"
-			(uuid "51ee7e39-c0f2-44df-81aa-87e4f0170d37")
-		)
-		(pin "5"
-			(uuid "22aa1006-4ed6-41b5-af10-dbd86a0c9892")
-		)
-		(pin "8"
-			(uuid "cae85d3c-4528-4720-b212-61e9cd16346d")
-		)
-		(pin "1"
-			(uuid "ec0bba5c-173a-4172-9c19-cf7cf5162de8")
-		)
-		(pin "3"
-			(uuid "08e35689-16fc-4f91-97dd-8cd68adbe01b")
-		)
-		(pin "4"
-			(uuid "93958081-962c-4e75-92e8-719cac3225fb")
-		)
-		(pin "6"
-			(uuid "1a1d2cd7-f035-4815-8969-3f093ee609f0")
-		)
-		(instances
-			(project "io_board"
-				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
-					(reference "RN12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Pack04")
-		(at 264.16 88.9 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a79752f6-112c-46aa-9f22-371fd1bf9151")
-		(property "Reference" "RN11"
-			(at 263.906 81.534 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R X4"
-			(at 263.906 83.566 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lcsc_footprints:C48442_RES-ARRAY-SMD_0402-8P-L2_0-W1_0-BL"
-			(at 264.16 81.915 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 264.16 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4 resistor network, parallel topology"
-			(at 264.16 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "d425182e-01cb-42da-8589-6d7af0e65df4")
-		)
-		(pin "2"
-			(uuid "00c67b3b-2d6d-4600-8497-f0e4d58515bc")
-		)
-		(pin "5"
-			(uuid "3f37b2b3-e7cb-466b-a793-3078c5a1fbe7")
-		)
-		(pin "8"
-			(uuid "161aea26-5df9-4e3f-881d-e616fd790506")
-		)
-		(pin "1"
-			(uuid "6f35f24f-05ca-48f0-b980-cdac6232330d")
-		)
-		(pin "3"
-			(uuid "1db83cf0-5e55-460f-86d9-5d1777c021fb")
-		)
-		(pin "4"
-			(uuid "541aaf54-ec48-4522-97c3-3b73b613517d")
-		)
-		(pin "6"
-			(uuid "e91a2b97-f777-4830-bcee-215c57d17ab1")
-		)
-		(instances
-			(project "io_board"
-				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
-					(reference "RN11")
 					(unit 1)
 				)
 			)
@@ -27375,6 +27275,104 @@
 			(project "io_board"
 				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
 					(reference "D206")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Pack04")
+		(at 218.44 66.04 270)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ae63669d-1ad0-4aa7-9400-fcfe6424396f")
+		(property "Reference" "RN2"
+			(at 218.44 75.946 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100R X4"
+			(at 218.44 73.914 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C48442_RES-ARRAY-SMD_0402-8P-L2_0-W1_0-BL"
+			(at 218.44 59.055 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4 resistor network, parallel topology"
+			(at 218.44 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "f224aaf8-f696-43c1-b21b-18d0925ce930")
+		)
+		(pin "2"
+			(uuid "e03dcb23-9375-4518-8a21-024a05a0b68d")
+		)
+		(pin "5"
+			(uuid "65ba65e5-a206-416a-9ed3-dd705d5590c1")
+		)
+		(pin "8"
+			(uuid "2d9bd2c0-282c-4c37-a14f-537b0c0d738f")
+		)
+		(pin "1"
+			(uuid "eb5a2f60-3be8-434d-ad72-c95ba5a550f8")
+		)
+		(pin "3"
+			(uuid "5b6cae83-d733-4f4b-b83b-bc08aa75bf54")
+		)
+		(pin "4"
+			(uuid "5c5c9f5f-ddc2-48e1-84cd-da52d0a55452")
+		)
+		(pin "6"
+			(uuid "4a46dcd5-ba03-4ebf-ae55-fc767fc84cb9")
+		)
+		(instances
+			(project "io_board"
+				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
+					(reference "RN2")
 					(unit 1)
 				)
 			)
@@ -28672,6 +28670,104 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Pack04")
+		(at 218.44 104.14 90)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d1fbb7b6-9e8f-48d7-b796-a7606fed4dfd")
+		(property "Reference" "RN4"
+			(at 218.44 111.506 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100R X4"
+			(at 218.44 109.474 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "lcsc_footprints:C48442_RES-ARRAY-SMD_0402-8P-L2_0-W1_0-BL"
+			(at 218.44 111.125 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 218.44 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "4 resistor network, parallel topology"
+			(at 218.44 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "7"
+			(uuid "5347eb36-7246-4c43-8f0a-c9622fc4917a")
+		)
+		(pin "2"
+			(uuid "9ae9c1d2-27d7-488d-9929-aa799fc4de75")
+		)
+		(pin "5"
+			(uuid "46635cc0-3d27-488c-8e77-3a369d949c27")
+		)
+		(pin "8"
+			(uuid "1f14d2d6-b93e-4a5a-9899-961785eb6a16")
+		)
+		(pin "1"
+			(uuid "7ed4d303-f827-4c9e-b861-78ed6b71fdcc")
+		)
+		(pin "3"
+			(uuid "ed64f9c4-128e-42cf-9d39-b32284999f24")
+		)
+		(pin "4"
+			(uuid "bd66520e-309e-44ec-b9c5-85e5dab9d27b")
+		)
+		(pin "6"
+			(uuid "bd69e287-1c6f-4cb1-939b-393c32c153b4")
+		)
+		(instances
+			(project "io_board"
+				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
+					(reference "RN4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 82.55 356.87 0)
 		(unit 1)
@@ -29210,103 +29306,6 @@
 			(project "io_board"
 				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
 					(reference "RN8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R_Pack04")
-		(at 218.44 101.6 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e04acbd4-5de4-4022-b17c-755983b3563e")
-		(property "Reference" "RN4"
-			(at 218.44 111.252 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R X4"
-			(at 218.44 109.474 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "lcsc_footprints:C48442_RES-ARRAY-SMD_0402-8P-L2_0-W1_0-BL"
-			(at 218.44 94.615 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 218.44 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4 resistor network, parallel topology"
-			(at 218.44 101.6 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "7"
-			(uuid "80823f4f-cd86-4b1a-b2ee-c3fffc94828f")
-		)
-		(pin "2"
-			(uuid "73728d19-2620-47a6-93f7-35d741b4e3c4")
-		)
-		(pin "5"
-			(uuid "d79bc531-c994-409a-83b2-98fc87e3d191")
-		)
-		(pin "8"
-			(uuid "6424b29e-7f3f-46fd-aeaa-852b1bd7243d")
-		)
-		(pin "1"
-			(uuid "f683b7a9-764f-4533-8504-b0ad97095839")
-		)
-		(pin "3"
-			(uuid "f45ec3f8-b15c-4e55-a379-3f72aeac5d2b")
-		)
-		(pin "4"
-			(uuid "cb8be7f1-960c-4fb3-b990-c412adbe9eea")
-		)
-		(pin "6"
-			(uuid "9c164544-943d-401a-a879-747703fd2cfc")
-		)
-		(instances
-			(project "io_board"
-				(path "/aad1238c-1cbb-43cd-b841-4803d2e9da0c"
-					(reference "RN4")
 					(unit 1)
 				)
 			)
