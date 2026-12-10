@@ -29,6 +29,7 @@ Remark: `burn` and `lose` module pinouts are designed such that it's possible to
 | game_loop    | 0101          | 5             |
 | piece        | 0110          | 6             |
 | next_piece   | 0111          | 7             |
+| display      | 1000          | 8             |
 
 ## Burn module
 
