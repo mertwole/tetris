@@ -17,6 +17,8 @@ pub fn run<USART, RX, TX, CLOCK>(
     let mut io = Io::parse(io_pins);
     let mut _delay = Delay::<ClockSpeed>::new();
 
+    ufmt::uwriteln!(&mut serial, "writing to the field").unwrap();
+
     clk.set_low();
 
     set_bus_value(&mut io.x_coord, 1);
@@ -126,12 +128,12 @@ fn set_bus_value<const N: usize>(bus: &mut [OutputPin; N], value: u8) {
             PinState::Low
         };
 
-        bus[N - bit].set_state(state);
+        bus[N - 1 - bit].set_state(state);
     }
 }
 
 fn read_bus_value<const N: usize>(bus: &[InputPin; N]) -> u8 {
     (0..N)
-        .map(|bit| (bus[N - bit].is_high() as u8) << bit)
+        .map(|bit| (bus[N - 1 - bit].is_high() as u8) << bit)
         .sum()
 }
