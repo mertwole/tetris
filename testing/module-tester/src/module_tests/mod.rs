@@ -51,41 +51,38 @@ where
             BoardId::Burn => {
                 ufmt::uwriteln!(&mut serial, "burn module found").unwrap();
                 burn::run(serial, clk, reset_n, module_specific);
-                panic!("Done");
             }
             BoardId::Lose => {
                 ufmt::uwriteln!(&mut serial, "lose module found").unwrap();
                 lose::run(serial, clk, reset_n, module_specific);
-                panic!("Done");
             }
             BoardId::Field => {
                 ufmt::uwriteln!(&mut serial, "field module found").unwrap();
                 field::run(serial, clk, reset_n, module_specific);
-                panic!("Done");
             }
             BoardId::Scores => {
                 ufmt::uwriteln!(&mut serial, "scores module found").unwrap();
                 scores::run(serial, clk, reset_n, module_specific);
-                panic!("Done");
             }
             BoardId::GameLoop => {
                 ufmt::uwriteln!(&mut serial, "game loop module found").unwrap();
                 game_loop::run(serial, clk, reset_n, module_specific);
-                panic!("Done");
             }
             BoardId::Piece => {
                 ufmt::uwriteln!(&mut serial, "piece module found").unwrap();
                 piece::run(serial, clk, reset_n, module_specific);
-                panic!("Done");
             }
             BoardId::NextPiece => {
                 ufmt::uwriteln!(&mut serial, "next piece module found").unwrap();
                 next_piece::run(serial, clk, reset_n, module_specific);
-                panic!("Done");
             }
             BoardId::Invalid(value) => {
                 ufmt::uwriteln!(&mut serial, "invalid module with id={}", value).unwrap();
             }
+        }
+
+        loop {
+            //
         }
     }
 }
