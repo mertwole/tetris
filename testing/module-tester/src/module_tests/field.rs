@@ -1,4 +1,5 @@
 use atmega_hal::{Atmega, Usart, delay::Delay, port::Pin, usart::UsartOps};
+use embedded_hal::digital::{OutputPin as _, PinState};
 
 use crate::{
     ClockSpeed,
@@ -13,9 +14,31 @@ pub fn run<USART, RX, TX, CLOCK>(
 ) where
     USART: UsartOps<Atmega, RX, TX>,
 {
-    let mut _io = Io::parse(io_pins);
-
+    let mut io = Io::parse(io_pins);
     let mut _delay = Delay::<ClockSpeed>::new();
+
+    clk.set_low();
+
+    set_bus_value(&mut io.x_coord, 1);
+    set_bus_value(&mut io.y_coord, 1);
+    set_bus_value(&mut io.din, 0b110);
+    io.write_enable.set_high();
+
+    clk.set_high();
+
+    io.write_enable.set_low();
+
+    clk.set_low();
+
+    set_bus_value(&mut io.x_coord, 1);
+    set_bus_value(&mut io.y_coord, 1);
+    io.read_enable.set_high();
+
+    clk.set_high();
+
+    let read_value = read_bus_value(&io.dout);
+
+    ufmt::uwriteln!(&mut serial, "read value: {}", read_value).unwrap();
 }
 
 struct Io {
@@ -93,4 +116,22 @@ impl Io {
             address_valid: io_47,
         }
     }
+}
+
+fn set_bus_value<const N: usize>(bus: &mut [OutputPin; N], value: u8) {
+    for bit in 0..N {
+        let state = if (value >> bit) % 2 == 1 {
+            PinState::High
+        } else {
+            PinState::Low
+        };
+
+        bus[N - bit].set_state(state);
+    }
+}
+
+fn read_bus_value<const N: usize>(bus: &[InputPin; N]) -> u8 {
+    (0..N)
+        .map(|bit| (bus[N - bit].is_high() as u8) << bit)
+        .sum()
 }
